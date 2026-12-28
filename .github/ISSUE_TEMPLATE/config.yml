@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 私下报告安全问题
+    url: https://github.com/Sense-Uesugi/Chrona-Windows/security/advisories/new
+    about: 涉及意外位置披露或资料安全时，请在此私下提交，勿附真实数据。
+  - name: Chrona for Android
+    url: https://github.com/Sense-Uesugi/Chrona-Android/issues/new/choose
+    about: 另一台设备上遇到的问题，请在对应的仓库反馈。

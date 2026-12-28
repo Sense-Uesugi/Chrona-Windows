@@ -1,0 +1,43 @@
+name: 导入格式
+description: 用虚构数据说明一种设备或应用的导出格式。
+title: "[格式] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请勿上传真实行程或附件。[涉及安全或隐私泄露时请私下报告](https://github.com/Sense-Uesugi/Chrona-Windows/security/advisories/new)。
+        请别上传自己导出的原文件。用 examples/midnight.csv 的虚构数值演示列名和单位就好。
+        如果不确定如何构造例子，可以只描述格式。
+  - type: input
+    id: origin
+    attributes:
+      label: 来源和导出方式
+      description: 公开的应用或设备名称、版本、导出菜单、是否转换。请省略账号、序列号和文件路径。
+      placeholder: 运动手表，版本未知，直接导出 CSV
+    validations:
+      required: true
+  - type: textarea
+    id: rules
+    attributes:
+      label: 记录怎样表示？
+      description: 请说说经纬度顺序、坐标系、时间单位和时区、分段规则。不清楚的写未知。
+      placeholder: 纬度在前，WGS84，Unix 毫秒，相邻两行属于同一段。
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: 可选的虚构例子
+      description: 只用合成数据，保留通用列名。不要复制真实记录或原文头部的设备信息。
+      placeholder: |
+        time_ms,lat,lon
+        1775404780000,31.231000,121.471000
+        1775404790000,31.231040,121.471100
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 发布前检查
+      options:
+        - label: 我只描述了格式或使用虚构数据，没有附上真实文件、身份信息或行踪。
+          required: true
