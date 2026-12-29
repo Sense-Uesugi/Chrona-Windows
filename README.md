@@ -1,18 +1,25 @@
 # Chrona for Windows · 从一趟旅行到一生的足迹
 
-[**下载 Windows x64 · 1.12.0 预览版**](https://github.com/Sense-Uesugi/Chrona-Windows/releases/download/v1.12.0-preview.1/Chrona-1.12.0-Windows-x64-preview.zip)　[安装与校验](DOWNLOAD.md)　[Android 版](https://github.com/Sense-Uesugi/Chrona-Android)　[English](README.en.md)
+[**下载 Windows x64 · 1.15.2 预览版**](https://github.com/Sense-Uesugi/Chrona-Windows/releases/download/v1.15.2-preview.1/Chrona-1.15.2-Windows-x64-preview.zip)　[安装与校验](DOWNLOAD.md)　[Android 版](https://github.com/Sense-Uesugi/Chrona-Android)　[English](README.en.md)
 
 手机里的旅行记录、运动手表导出的徒步路线、攒了几年的 GPS 文件，都可以收进同一张地图。下次旅行回来，再把新的一段加进去。
 
 **Chrona 把原文件和轨迹保存在你的设备上。** 平时可以离线看地图。记得时间，就翻到那一天。只记得地点，就从地图上找回你去过的几次。
 
-> **免安装 ZIP，26.45 MiB，未签名。** 请先[核对文件](DOWNLOAD.md)，解压后运行 `Chrona.exe`。用过旧版的电脑可能直接打开原资料库，请先[备份](guide/your-data.md)。
+> **免安装 ZIP，26.51 MiB，未签名。** 请先[核对文件](DOWNLOAD.md)，解压后运行 `Chrona.exe`。用过旧版的电脑可能直接打开原资料库，请先[备份](guide/your-data.md)。
 
-[导入我的轨迹](guide/import.md) · [三年示例](examples/README.md) · [查看版本说明](https://github.com/Sense-Uesugi/Chrona-Windows/releases/tag/v1.12.0-preview.1) · [反馈](CONTRIBUTING.md)
+[导入我的轨迹](guide/import.md) · [三年示例](examples/README.md) · [查看版本说明](https://github.com/Sense-Uesugi/Chrona-Windows/releases/tag/v1.15.2-preview.1) · [反馈](CONTRIBUTING.md)
 
-![Windows 版的足迹地图。几年的旅行按时间着色，左边可以翻看当天的行程。](guide/images/travels.png)
+![Chrona 1.15.2 的本地足迹地图。左边是一天的时间线，右上角可以切换底图或只看地图。](guide/images/v115-map.png)
 
-*图中是虚构的三年旅行，用软件内置的本地底图显示。[查看 GPX](examples/travels.gpx) · [下载示例合集](https://github.com/Sense-Uesugi/Chrona-Windows/releases/download/v1.12.0-preview.1/Chrona-sample-trips.zip) · [地图数据与署名](MAPS.md)*
+*1.15.2 界面示例，使用虚构轨迹和内置参考图。[地图来源和署名](MAPS.md) · [查看三年旅行示例](examples/README.md) · [下载可选示例合集](https://github.com/Sense-Uesugi/Chrona-Windows/releases/download/v1.15.2-preview.1/Chrona-sample-trips.zip)*
+
+## 1.15.2 有哪些变化
+
+- **想把地图铺满窗口**　点右上角的 **只看地图**，按 Esc 回到时间线，位置和缩放保持不变。
+- **想找某次出行**　打开 **轨迹** 搜名字或地点。点一条记录就能 **回放此段**。从详情点左上角箭头，回到刚才看到的那一行。[看操作图解](guide/map.md#从列表回放一段路)
+- **想核对一段长直线**　地图默认隐藏跨越长时间空白的可疑连线。旧记录也生效，里程和导出不变。[怎样显示原来的连线](guide/map.md#为什么路线中间有空白)
+- **想看清沿途街道**　从右上角选街道、卫星或混合等在线底图，无需登录。默认使用本地地图。在线服务会收到浏览区域的请求，EOX 2025 影像仅限非商业使用。[底图与隐私](MAPS.md)
 
 ## 先放进一趟自己的旅行
 
@@ -34,7 +41,7 @@
 
 ## 电脑和手机
 
-Windows **1.12.0** 适合集中导入、整理与回顾。[Android **1.11.0**](ANDROID.md) 可以在路上主动记录，也能导入文件。两端各自保存，暂时没有自动同步。用手机记录后，可以[把 GPX 带回电脑](guide/android.md#手动带到电脑)。
+Windows 版适合集中导入、整理与回顾。[Android 版](ANDROID.md) 可以在路上主动记录，也能导入文件。两端各自保存，暂时没有自动同步。用手机记录后，可以[把 GPX 带回电脑](guide/android.md#手动带到电脑)。
 
 两版都提供闭源预览。使用本地底图可以离线回顾。选用在线街道或卫星地图时，服务商会收到所看区域的图块请求。[数据和隐私](PRIVACY.md)
 

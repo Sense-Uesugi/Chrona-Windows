@@ -11,16 +11,45 @@ Windows 和 Android 都内置了全球参考图，适合看一趟旅行跨过哪
 | 本地地图、手机记录画面 | Natural Earth 的陆地、主要道路、铁路、河湖和地名，另有 GeoNames 城镇标注 | 不需要 |
 | 离线找城市、统计到过的城市 | Natural Earth 城市参考点。地图上能看见的地名不一定都能搜到 | 不需要 |
 | Windows 的点亮地图 | 世界和参考城市用 Natural Earth。省级、地市和区县用下方列出的独立边界数据 | 不需要 |
-| 在线街道 | OpenStreetMap 的地图图块 | 需要 |
-| 卫星、混合图、高清街道或联网查地名 | MapTiler 服务，需自行配置密钥 | 需要 |
+| 高清街道、夜色 | OpenFreeMap 的矢量地图 | 需要 |
+| 卫星、混合 | EOX 的 2025 年全球合成影像。混合还叠加 OpenFreeMap 的道路和标注 | 需要 |
+| 地形 | EOX Terrain Light 和 OpenFreeMap | 需要 |
+| 区域航拍 | 只在选中航拍来源、放大到对应区域后请求 | 需要 |
+| 经典街道 | OpenStreetMap 的地图图块 | 需要 |
+| 高级设置里的 MapTiler 底图或联网查地名 | 需自己配置密钥，费用取决于所选方案 | 需要 |
 
-### 为什么同一趟旅行会显示不同的城市
+## 怎样换底图
+
+电脑右上角点 **街道** 或 **卫星**，点叠层图标看其余选项。手机点日期栏右侧的底图名称，选好后点 **完成**。高清街道、夜色、卫星、混合与地形都无需注册或填写密钥。路线看不清时试试 **突出轨迹**。遇到网络故障，可以点 **重试底图**，也可以切回 **本地**。
+
+**回顾日期只筛选轨迹。** 全球卫星图使用 2025 年的合成影像，分辨率约 10 米。想认清路口，选 **混合** 看路名，或者切到 **高清街道**。在线影像没有打包进应用，覆盖和可用性会随服务而变。
+
+### 卫星、街道和地形的来源
+
+- **卫星与混合的全球影像**　EOxCloudless [https://cloudless.eox.at](https://cloudless.eox.at/) by [EOX IT Services GmbH](https://eox.at/) (Contains modified Copernicus Sentinel data 2025)。仅限非商业使用，适用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。分享影像时，按 [EOX 署名要求](https://cloudless.eox.at/license-non-commercial)在图内或紧邻图片处保留清晰的署名，线上发布请带上链接。
+- **街道与文字**　[OpenFreeMap](https://openfreemap.org/) · [© OpenMapTiles](https://openmaptiles.org/) · Data from [OpenStreetMap](https://www.openstreetmap.org/copyright)。
+- **地形**　[EOX::Maps](https://maps.eox.at/) 提供 Terrain Light。Data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors and [others](https://maps.eox.at/#data), Rendering © [EOX](https://eox.at/)。
+
+Chrona 在设备上绘制地图样式，按你的设置调整明暗和饱和度，叠加个人轨迹。
+
+### 需要局部航拍时
+
+航拍增强默认关闭。在 **卫星** 或 **混合** 里选择相应地区，再放大到覆盖范围。未覆盖处仍显示全球影像。拍摄时间和清晰度因地区而异。
+
+| 地区 | 来源 |
+| --- | --- |
+| 日本 | [国土地理院](https://maps.gsi.go.jp/development/ichiran.html) · GRUS画像（© Axelspace） |
+| 瑞士 | [© swisstopo · SWISSIMAGE](https://www.swisstopo.admin.ch/en/orthoimage-swissimage) |
+| 法国本土 | [© IGN · BD ORTHO®](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO) |
+| 美国本土 | [USDA · USGS The National Map](https://www.usgs.gov/programs/national-geospatial-program/national-map) |
+
+## 为什么同一趟旅行会显示不同的城市
 
 记录旁的“附近”表示在同一参考区域内，找到距记录点 25 公里内最近的参考城市。城镇标注只帮助读图。Windows 的地市和区县则按简化轮廓判断。经过一座城市的郊外，可能点亮了这个地市，却没靠近任何参考城市。
 
 点亮地图默认包括经过和飞越。想回想在哪儿歇过脚，可以勾选 **只看停留**。停留由连续记录推算。边界附近、海面或资料不完整的地方可能漏计或错分。地图用于回顾，不能代替导航、正式界线或到访证明。
 
-### 哪些操作会把信息发到网上
+## 哪些操作会把信息发到网上
 
 - 切到在线底图后，服务商会收到所看区域和缩放级别对应的图块请求，可能据此推断你在看哪里。切回本地可停止后续在线底图请求。
 - 即便底图选了本地，主动勾选联网搜索并提交地名，仍会把搜索文字和密钥发给 MapTiler。想完全离线，可用本地城市搜索或直接输入经纬度。
@@ -36,7 +65,7 @@ Windows 和 Android 都内置了全球参考图，适合看一趟旅行跨过哪
 
 **Windows 点亮地图的边界。** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Open Database License 1.0（ODbL）](https://opendatacommons.org/licenses/odbl/1-0/)。使用 [Geofabrik 中国区数据](https://download.geofabrik.de/asia/china.html)的 2026 年 12 月 25 日快照，筛选行政区、拼合闭合轮廓、简化并压缩坐标。台湾的省级轮廓取自 [geoBoundaries](https://www.geoboundaries.org/) 的 [2019 年中国省级数据](https://www.geoboundaries.org/api/current/gbOpen/CHN/ADM1/)，该条目标注为公有领域，原图由 [Newfraferz87 在 Wikimedia Commons 发布](https://commons.wikimedia.org/wiki/File:China_blank_province_map.svg)。仅抽取这一轮廓并转换坐标精度。
 
-> 想复用这份边界数据，可在 Windows 发行附件中查找 [`Chrona-1.12.0-map-data.zip`](https://github.com/Sense-Uesugi/Chrona-Windows/releases/download/v1.12.0-preview.1/Chrona-1.12.0-map-data.zip)。其中的 `china.json` 是完整、可机器读取的衍生数据库，按 ODbL 1.0 提供，含格式说明。Windows 版已内置该数据，日常看图无需另装。Android 版不含这份数据。这个压缩包不提供街道底图，也不含任何人的轨迹。
+> 想复用这份边界数据，可在 Windows 发行附件中查找 [`Chrona-1.12.0-map-data.zip`](https://github.com/Sense-Uesugi/Chrona-Windows/releases/download/v1.15.2-preview.1/Chrona-1.12.0-map-data.zip)。其中的 `china.json` 是完整、可机器读取的衍生数据库，按 ODbL 1.0 提供，含格式说明。Windows 版已内置该数据，日常看图无需另装。Android 版不含这份数据。这个压缩包不提供街道底图，也不含任何人的轨迹。
 
 <details>
 <summary>查看参考图版本与点亮范围</summary>

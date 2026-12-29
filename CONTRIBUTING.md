@@ -25,7 +25,7 @@ Chrona 目前以试用软件和使用说明的方式提供，暂不接受程序�
 ## 一段可以直接套用的文字
 
 ```text
-Windows 1.12.0，使用示例 travels.gpx，回顾时区为 Asia/Shanghai。
+Windows 1.15.2，使用示例 travels.gpx，回顾时区为 Asia/Shanghai。
 我选了 2026 年 5 月，想看这次旅行第二天的路。
 接下来点了……
 我以为会看到……

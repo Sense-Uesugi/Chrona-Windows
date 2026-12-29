@@ -10,7 +10,7 @@
 
 ## 一张图里看三年的旅行
 
-[查看三年江南旅行 GPX](travels.gpx) · [下载示例合集](https://github.com/Sense-Uesugi/Chrona-Windows/releases/download/v1.12.0-preview.1/Chrona-sample-trips.zip) · 3 个行程，6 段，983 个点。
+[查看三年江南旅行 GPX](travels.gpx) · [下载示例合集](https://github.com/Sense-Uesugi/Chrona-Windows/releases/download/v1.15.2-preview.1/Chrona-sample-trips.zip) · 3 个行程，6 段，983 个点。
 
 ![三年间的三次虚构旅行，轨迹经过江南不同城市。左侧时间线只列最后一天。](../guide/images/travels.png)
 

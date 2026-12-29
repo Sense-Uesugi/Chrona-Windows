@@ -13,7 +13,7 @@ body:
     attributes:
       label: 哪个版本和系统？
       description: 在「更多 → 本地资料库」只抄版本号。找不到可以填未知。
-      placeholder: Windows 11，Chrona 1.12.0
+      placeholder: Windows 11，Chrona 1.15.2
     validations:
       required: true
   - type: textarea
